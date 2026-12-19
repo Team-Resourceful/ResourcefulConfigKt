@@ -13,6 +13,15 @@ pluginManagement {
     }
 }
 
+dependencyResolutionManagement {
+    versionCatalogs {
+        create("testLibs") {
+            from(files("testProject/gradle/libs.versions.toml"))
+        }
+    }
+}
+
+include("testProject")
 include("common")
 include("fabric")
 include("neoforge")

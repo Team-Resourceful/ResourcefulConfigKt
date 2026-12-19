@@ -1,0 +1,17 @@
+[versions]
+
+# Minecraft
+minecraft = "26.3"
+fabricLoader = "0.20.1"
+fabricApi = "0.160.4+26.3"
+fabricKt = "1.13.12+kotlin.2.4.0"
+
+# Dependencies
+resourcefulConfig = "6.0.1"
+
+[libraries]
+
+resourcefulconfig = { module = "com.teamresourceful.resourcefulconfig:resourcefulconfig-fabric-26.3", version.ref = "resourcefulConfig" }
+fabricLoader = { module = "net.fabricmc:fabric-loader", version.ref = "fabricLoader" }
+fabricApi = { module = "net.fabricmc.fabric-api:fabric-api", version.ref = "fabricApi" }
+fabricKt = { module = "net.fabricmc:fabric-language-kotlin", version.ref = "fabricKt" }
